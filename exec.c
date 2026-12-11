@@ -124,7 +124,7 @@ int start_tail(char *filename, char retry_open, char follow_filename, int initia
 		/* run tail! */
 		if (-1 == execvp(pars[0], pars)) error_exit(TRUE, FALSE, "Error while starting process %s.\n", pars[0]);
 
-		/* if execlp returns, an error occured */
+		/* if execlp returns, an error occurred */
 		error_exit(FALSE, FALSE, "An error occured while starting process %s!\n", pars[0]);
 	}
 
